@@ -1,0 +1,87 @@
+* {
+  color: rgb(255, 255, 255);
+text-decoration: none;
+}
+html,
+body,main {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: black;
+  overflow-x: hidden;
+}
+/* nav */
+header nav {
+  width: 97vw;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 24px;
+  background-color: #fff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+header nav img{
+    width: 50px ;
+    height: 50px;
+}
+
+
+button{
+    background-color: black;
+    width: 90px;
+    height: 30px;
+    border-radius: 20px;
+    color: red;
+}
+#input{
+    width: 300px;
+    height:200px;
+    border: #fff groove 10px;
+    display: flex;
+    flex-direction:column ;
+    z-index: 2;
+    position: absolute;
+    top: 90px;
+    right: 50px;
+    visibility: hidden;
+}
+#input textarea{
+    height: 190px;
+    color: black;
+}
+#input button,label{
+    width: 300px;
+    height: 50px;
+    font-weight: bold;
+}
+#input label{
+    text-align: center;
+    background-color: black;
+}
+#input button:hover{
+background-color: greenyellow;
+color: black;
+}
+
+#container{
+  min-height: 550px;
+  display: flex;
+  flex-wrap: wrap;
+}
+#container div{
+  margin: 10px;
+  width: 250px;
+  height: 200px;
+  overflow: auto;
+  border: 10px groove white;
+  border-radius: 20px;
+}
+#container div h1{
+  text-align: center;
+}
+#container div p{
+  padding: 10px;
+}
